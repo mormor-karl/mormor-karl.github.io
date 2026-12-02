@@ -39,82 +39,82 @@ author_profile: true
 ## Presentations
 
 **2026**
-* **Lisa Södergård, Therese Lindström Tiedemann** (7. October, 2026) Eget namn, en pseudonym eller det spelar ingen roll – när deltagaren själv får välja. /Own name, a pseudonym or it doesn't matter. Svenskans beskrivning 41, Umeå, Sweden.
+* **Lisa Södergård, Therese Lindström Tiedemann** (7 October, 2026) Eget namn, en pseudonym eller det spelar ingen roll – när deltagaren själv får välja. /Own name, a pseudonym or it doesn't matter. Svenskans beskrivning 41, Umeå, Sweden.
   
-*  **Lisa Södergård** (7. October, 2026) Anonymisera, pseudonymisera och andra dataskyddstermer och - begrepp. /Anonymisation, pseudonymisation and other data protection terms and concepts. Svenskans beskrivning 41, Umeå, Sweden.
+*  **Lisa Södergård** (7 October, 2026) Anonymisera, pseudonymisera och andra dataskyddstermer och - begrepp. /Anonymisation, pseudonymisation and other data protection terms and concepts. Svenskans beskrivning 41, Umeå, Sweden.
    
-* **Maria Irena Szawerna**. (24. September, 2026) NN eller Svensson? Pseudonymer och det offentliga samtalet, a presentation at Bokmässan 2026. Gothenburg, Sweden.
+* **Maria Irena Szawerna**. (24 September, 2026) NN eller Svensson? Pseudonymer och det offentliga samtalet, a presentation at Bokmässan 2026. Gothenburg, Sweden.
 
-* **Lisa Södergård, Therese Lindström Tiedemann** (19. May, 2026) Autentiska och syntetiska ortnamn – associationer till språk och kulturarv. /Authentic and synthethic place names - associations to language and cultural heritage. NORNA-symposium on Names and cultural heritage, Reykjavik, Iceland.
+* **Lisa Södergård, Therese Lindström Tiedemann** (19 May, 2026) Autentiska och syntetiska ortnamn – associationer till språk och kulturarv. /Authentic and synthethic place names - associations to language and cultural heritage. NORNA-symposium on Names and cultural heritage, Reykjavik, Iceland.
 
-* **Maria Irena Szawerna, Jacob Lee Suchardt**. (13. May, 2026) Fill-in-the-Blanks: Automatic Generation and Evaluation of Language Models' Pseudonyms for English and Swedish Texts, a poster at LREC 2026. Palma de Mallorca, Spain.
+* **Maria Irena Szawerna, Jacob Lee Suchardt**. (13 May, 2026) Fill-in-the-Blanks: Automatic Generation and Evaluation of Language Models' Pseudonyms for English and Swedish Texts, a poster at LREC 2026. Palma de Mallorca, Spain.
 
-* **Maria Irena Szawerna**, Simon Dobnik. (12. May, 2026) Birds of a Feather: Do Embedding Representations of Personal Information Flock Together?, LEGAL2026 and CALD-pseudo 2026 @ LREC 2026. Palma de Mallorca, Spain.
+* **Maria Irena Szawerna**, Simon Dobnik. (12 May, 2026) Birds of a Feather: Do Embedding Representations of Personal Information Flock Together?, LEGAL2026 and CALD-pseudo 2026 @ LREC 2026. Palma de Mallorca, Spain.
 
-* **Maria Irena Szawerna**. (20. April, 2026) Sense and sensitivity: insights into detecting and replacing personal information in Swedish texts. Mid-seminar in the Higher Seminar series @ the Department of Swedish, Multilingualism, Language Technology, University of Gothenburg. Gothenburg, Sweden.
+* **Maria Irena Szawerna**. (20 April, 2026) Sense and sensitivity: insights into detecting and replacing personal information in Swedish texts. Mid-seminar in the Higher Seminar series @ the Department of Swedish, Multilingualism, Language Technology, University of Gothenburg. Gothenburg, Sweden.
 
-* **Elena Volodina, Lisa Södergård, Therese Lindström Tiedemann**. (9. April, 2026) Anonymisering, pseudonymisering och inverkan på texter och språkvetenskaplig forskning = Anonymisation, pseudonymisation and the effect on texts and linguistic research. Invited Presentation at Namnforum, Uppsala University, Sweden. 
+* **Elena Volodina, Lisa Södergård, Therese Lindström Tiedemann**. (9 April, 2026) Anonymisering, pseudonymisering och inverkan på texter och språkvetenskaplig forskning = Anonymisation, pseudonymisation and the effect on texts and linguistic research. Invited Presentation at Namnforum, Uppsala University, Sweden. 
 
-* **Therese Lindström Tiedemann, Lisa Södergård**. (13. March, 2026) “Hen är en bra kille”. Pronomen i pseudonymisering av forskningsdata /"Hen is a good guy". Pronouns in pseudonymisation of research data. Svenskan i Finland 22, Tampere, Finland. 
+* **Therese Lindström Tiedemann, Lisa Södergård**. (13 March, 2026) “Hen är en bra kille”. Pronomen i pseudonymisering av forskningsdata /"Hen is a good guy". Pronouns in pseudonymisation of research data. Svenskan i Finland 22, Tampere, Finland. 
 
 
 **2025**
 
-* **Maria Irena Szawerna**, David Alfter, Elena Volodina. (1. October, 2025) Annotating Personal Information in Swedish Texts with SPARV. Poster presentation at the Bazaar of the CLARIN Annual Conference 2025, Vienna, Austria.
+* **Maria Irena Szawerna**, David Alfter, Elena Volodina. (1 October, 2025) Annotating Personal Information in Swedish Texts with SPARV. Poster presentation at the Bazaar of the CLARIN Annual Conference 2025, Vienna, Austria.
 
-* **Lisa Södergård, Therese Lindström Tiedemann**, Elena Volodina, Simon Dobnik, Maria Szawerna, Ricardo Muñoz Sánchez och Xuan-Son Vu. (26/5 2025) Om mormor Karl sägs vara 27 år gammal, vad säger det om skribenten? En presentation
+* **Lisa Södergård, Therese Lindström Tiedemann**, Elena Volodina, Simon Dobnik, Maria Szawerna, Ricardo Muñoz Sánchez och Xuan-Son Vu. (26 May 2025) Om mormor Karl sägs vara 27 år gammal, vad säger det om skribenten? En presentation
 om att identifiera och ersätta identifierande element i språkvetenskapliga forskningsdata. Ingår i workshoppen [Pseudonymisering inom språkvetenskap.](https://mormor-karl.github.io/events/svenskans-beskrivning/) Svenskans beskrivning 40, Stockholms universitet.
 
-* **Lisa Södergård**. (28/5 2025) Pseudonymisering av orter, skolor och organisationer – hur gör språkforskare i praktiken?. Svenskans beskrivning 40, Stockholms universitet.
+* **Lisa Södergård**. (28 May 2025) Pseudonymisering av orter, skolor och organisationer – hur gör språkforskare i praktiken?. Svenskans beskrivning 40, Stockholms universitet.
 
-* **Lisa Södergård, Therese Lindström Tiedemann**. (12/5 2025) Att ansvarsfullt skydda och dölja identitet i språkforskning. [Språkvetenskapsdagarna 2025](https://www.helsinki.fi/sv/konferenser/sprakvetenskapsdagarna-2025), Helsingfors universitet.
+* **Lisa Södergård, Therese Lindström Tiedemann**. (12 May 2025) Att ansvarsfullt skydda och dölja identitet i språkforskning. [Språkvetenskapsdagarna 2025](https://www.helsinki.fi/sv/konferenser/sprakvetenskapsdagarna-2025), Helsingfors universitet.
 
-* **Maria Irena Szawerna**,  Simon Dobnik, Ricardo Muñoz Sánchez, Elena Volodina. (3. March, 2025) The Devil’s in the Details: the Detailedness of Classes Influences Personal Information Detection and Labeling. NoDaLiDa/Baltic-HLT 2025, Tallinn, Estonia.
+* **Maria Irena Szawerna**,  Simon Dobnik, Ricardo Muñoz Sánchez, Elena Volodina. (3 March, 2025) The Devil’s in the Details: the Detailedness of Classes Influences Personal Information Detection and Labeling. NoDaLiDa/Baltic-HLT 2025, Tallinn, Estonia.
 
-* **Nikolai Ilinykh, Maria Irena Szawerna**. (2. March, 2025) “I Need More Context and an English Translation”: Analysing How LLMs Identify Personal Information in Komi, Polish, and English. A poster at RESOURCEFUL 2025 @ NoDaLiDa/Baltic-HLT 2025, Tallinn, Estonia.
+* **Nikolai Ilinykh, Maria Irena Szawerna**. (2 March, 2025) “I Need More Context and an English Translation”: Analysing How LLMs Identify Personal Information in Komi, Polish, and English. A poster at RESOURCEFUL 2025 @ NoDaLiDa/Baltic-HLT 2025, Tallinn, Estonia.
 
 
 **2024**
 
-* **Lisa Södergård, Therese Lindström Tiedemann**. (11. December, 2024) Mormor Karl och personuppgifterna i språkvetenskapen. Nordiska forskarseminariet, Helsingfors universitet. (onsite and on zoom)
+* **Lisa Södergård, Therese Lindström Tiedemann**. (11 December 2024) Mormor Karl och personuppgifterna i språkvetenskapen. Nordiska forskarseminariet, Helsingfors universitet. (onsite and on zoom)
 
-* **Maria Irena Szawerna**, Simon Dobnik, Ricardo Muñoz Sánchez, Elena Volodina. (27. November, 2024). Swedish Learner Essays Revisited: Further Insights into Detecting Personal Information.
+* **Maria Irena Szawerna**, Simon Dobnik, Ricardo Muñoz Sánchez, Elena Volodina. (27 November 2024). Swedish Learner Essays Revisited: Further Insights into Detecting Personal Information.
 The Tenth Swedish Language Technology Conference (SLTC), 27-29 November, 2024, Linköping, Sweden .
 
-* **Maria Irena Szawerna**, Simon Dobnik, Therese Lindström Tiedemann, Lisa Södergård, Ricardo Muñoz Sánchez, Xuan-Son Vu, Elena Volodina. (19. November, 2024). AI for open research data with Grandma Karl. Privacy and AI: Towards a trustworthy eco-system (AI trust) workshop, WASP HS conference. Gothenburg, Sweden. 
+* **Maria Irena Szawerna**, Simon Dobnik, Therese Lindström Tiedemann, Lisa Södergård, Ricardo Muñoz Sánchez, Xuan-Son Vu, Elena Volodina. (19 November, 2024). AI for open research data with Grandma Karl. Privacy and AI: Towards a trustworthy eco-system (AI trust) workshop, WASP HS conference. Gothenburg, Sweden. 
 
-* **Ricardo Muñoz Sánchez, Maria Irena Szawerna** (8. October, 2024). As words have power, names have power. CLEANUP seminar, Oslo, Norway.   
+* **Ricardo Muñoz Sánchez, Maria Irena Szawerna** (8 October, 2024). As words have power, names have power. CLEANUP seminar, Oslo, Norway.   
 
-* **Lisa Södergård** (3 October, 2024). Behandlingen av personuppgifter i språkvetenskapliga forskningspublikationer. Föredrag på konferensen Svenskan i Finland 3–4.10.2024, Uleåborg.
+* **Lisa Södergård** (3 October 2024). Behandlingen av personuppgifter i språkvetenskapliga forskningspublikationer. Föredrag på konferensen Svenskan i Finland 3–4.10.2024, Uleåborg.
 
-* **Maria Irena Szawerna**, Simon Dobnik, Therese Lindström Tiedemann, Lisa Södergård, Ricardo Muñoz Sánchez, Xuan-Son Vu, Elena Volodina (3. October, 2024). AI for open research data with Grandma Karl. Beyond Words Theoretical, Experimental, and Computational Approaches to Language, Contexts, and Modalities, Gothenburg, Sweden.
+* **Maria Irena Szawerna**, Simon Dobnik, Therese Lindström Tiedemann, Lisa Södergård, Ricardo Muñoz Sánchez, Xuan-Son Vu, Elena Volodina (3 October 2024). AI for open research data with Grandma Karl. Beyond Words Theoretical, Experimental, and Computational Approaches to Language, Contexts, and Modalities, Gothenburg, Sweden.
 
 * **Elena Volodina** (September, 2024). Open access to research data - is pseudonymization an answer? Talk at the Higher Seminar, University of Gothenburg [slides]
 
 * **Ricardo Muñoz Sánchez**, Simon Dobnik, Therese Lindström Tiedemann, Maria Irena Szawerna and Elena Volodina. (August, 2024) Name Biases in Automated Essay Assessment. An abstract at the 28th International Congress of Onomastic Sciences - University of Helsinki, Helsinki, Finland [link]
 
-* **Maria Irena Szawerna** (19. June, 2024). AI for open research data with Grandma Karl. Symposium on ‘Humanistic AI’ workshop, Gothenburg, Sweden.
+* **Maria Irena Szawerna** (19 June, 2024). AI for open research data with Grandma Karl. Symposium on ‘Humanistic AI’ workshop, Gothenburg, Sweden.
 
-* Maria Irena Szawerna, **Simon Dobnik**, Therese Lindström Tiedemann, **Ricardo Muñoz Sánchez**, Xuan-Son Vu and **Elena Volodina**. (22. May, 2024) Pseudonymization Categories across Domain Boundaries. A poster at LREC-Coling 2025, Turin, Italy.
+* Maria Irena Szawerna, **Simon Dobnik**, Therese Lindström Tiedemann, **Ricardo Muñoz Sánchez**, Xuan-Son Vu and **Elena Volodina**. (22 May, 2024) Pseudonymization Categories across Domain Boundaries. A poster at LREC-Coling 2025, Turin, Italy.
 
-* **Ricardo Muñoz Sánchez**, Simon Dobnik, Maria Irena Szawerna, Therese Lindström Tiedemann and Elena Volodina. (21. March, 2024) Did the Names I Used within My Essay Affect My Score? Diagnosing Name Biases in Automated Essay Scoring. CALD-pseudo workshop at EACL, St Julians, Malta.
+* **Ricardo Muñoz Sánchez**, Simon Dobnik, Maria Irena Szawerna, Therese Lindström Tiedemann and Elena Volodina. (21 March, 2024) Did the Names I Used within My Essay Affect My Score? Diagnosing Name Biases in Automated Essay Scoring. CALD-pseudo workshop at EACL, St Julians, Malta.
 
-* **Maria Irena Szawerna**, Simon Dobnik, Ricardo Muñoz Sánchez, Therese Lindström Tiedemann and Elena Volodina. (21. March, 2024) Detecting Personal Identifiable Information in Swedish Learner Essays. CALD-pseudo workshop at EACL, St Julians, Malta.
+* **Maria Irena Szawerna**, Simon Dobnik, Ricardo Muñoz Sánchez, Therese Lindström Tiedemann and Elena Volodina. (21 March, 2024) Detecting Personal Identifiable Information in Swedish Learner Essays. CALD-pseudo workshop at EACL, St Julians, Malta.
 
 
 **2023**
 
-* **Xuan-Son Vu** (29. November, 2023). Privacy preserving ML / AI: problems, regulations, research, and solutions.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
+* **Xuan-Son Vu** (29 November, 2023). Privacy preserving ML / AI: problems, regulations, research, and solutions.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
 
-* **Simon Dobnik** (29. November, 2023). Language models, computational semantics and meaning representation.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
+* **Simon Dobnik** (29 November, 2023). Language models, computational semantics and meaning representation.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
 
-* **Ricardo Muñoz Sánchez** (29. November, 2023). Name Biases in Automated Essay Assessment.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
+* **Ricardo Muñoz Sánchez** (29 November, 2023). Name Biases in Automated Essay Assessment.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
 
-* **Therese Lindström Tiedemann** (29. November, 2023) When Sverige is better than Sweden, Open house at Mormor Karl, workshop at the University of Gothenburg.
+* **Therese Lindström Tiedemann** (29 November, 2023) When Sverige is better than Sweden, Open house at Mormor Karl, workshop at the University of Gothenburg.
 
-* **Maria Irena Szawerna** (29. November, 2023). Sense and Sensitivity: what do we need to turn private information into pseudonyms? Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
+* **Maria Irena Szawerna** (29 November, 2023). Sense and Sensitivity: what do we need to turn private information into pseudonyms? Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
 
-* **Elena Volodina** (29. November, 2023). Mormor Karl’s Research Agenda.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
+* **Elena Volodina** (29 November, 2023). Mormor Karl’s Research Agenda.  Open house at Mormor Karl, workshop at the University of Gothenburg, Gothenburg, Sweden.
 
 
 
